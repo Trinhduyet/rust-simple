@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.55);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.8);
+}
+
+/* Highlight.js Syntax Theme — Light Mode (Stripe / GitHub inspired) */
+.hljs {
+  color: #1e293b;
+  background: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #c2410c;
+  font-weight: 500;
+}
+
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-title.class_ {
+  color: #6d28d9;
+  font-weight: 500;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-title.function_ {
+  color: #0369a1;
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: #15803d;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #b45309;
+}
+
+.hljs-built_in,
+.hljs-builtin-name {
+  color: #0f766e;
+}
+
+.hljs-meta,
+.hljs-meta .hljs-keyword,
+.hljs-attribute,
+.hljs-attr {
+  color: #7c3aed;
+}
+
+.hljs-symbol,
+.hljs-bullet,
+.hljs-link {
+  color: #db2777;
+}
+
+.hljs-params {
+  color: #334155;
+}
+
+.hljs-punctuation {
+  color: #64748b;
+}
+
+/* Highlight.js Syntax Theme — Dark Mode (Refined Tokyo Night / Rust Docs) */
+.dark .hljs {
+  color: #e2e8f0;
+  background: transparent;
+}
+
+.dark .hljs-comment,
+.dark .hljs-quote {
+  color: #64748b;
+  font-style: italic;
+}
+
+.dark .hljs-keyword,
+.dark .hljs-selector-tag,
+.dark .hljs-subst {
+  color: #fb923c;
+  font-weight: 500;
+}
+
+.dark .hljs-type,
+.dark .hljs-class .hljs-title,
+.dark .hljs-title.class_ {
+  color: #c4b5fd;
+  font-weight: 500;
+}
+
+.dark .hljs-title,
+.dark .hljs-section,
+.dark .hljs-title.function_ {
+  color: #38bdf8;
+}
+
+.dark .hljs-string,
+.dark .hljs-doctag,
+.dark .hljs-regexp {
+  color: #4ade80;
+}
+
+.dark .hljs-number,
+.dark .hljs-literal,
+.dark .hljs-variable,
+.dark .hljs-template-variable,
+.dark .hljs-tag .hljs-attr {
+  color: #fbbf24;
+}
+
+.dark .hljs-built_in,
+.dark .hljs-builtin-name {
+  color: #2dd4bf;
+}
+
+.dark .hljs-meta,
+.dark .hljs-meta .hljs-keyword,
+.dark .hljs-attribute,
+.dark .hljs-attr {
+  color: #a78bfa;
+}
+
+.dark .hljs-symbol,
+.dark .hljs-bullet,
+.dark .hljs-link {
+  color: #f472b6;
+}
+
+.dark .hljs-params {
+  color: #cbd5e1;
+}
+
+.dark .hljs-punctuation {
+  color: #94a3b8;
+}
+
+/* Subtle grid background for hero */
+.bg-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .bg-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
